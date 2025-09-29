@@ -1,0 +1,23 @@
+{
+    "list": [
+        "bytes",
+        "context",
+        "encoding/json",
+        "fmt",
+        "io",
+        "log",
+        "math/rand",
+        "net/http",
+        "os",
+        "path/filepath",
+        "time",
+        "strconv",
+        "strings",
+
+        "golang.org/x/oauth2",
+        "golang.org/x/oauth2/google",
+        "google.golang.org/api/drive/v3",
+        "google.golang.org/api/option",
+        "gopkg.in/yaml.v3"
+    ]
+}
